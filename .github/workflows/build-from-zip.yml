@@ -1,4 +1,4 @@
-name: Build from ZIP
+name: Build from ZIP1
 on:
   push:
   workflow_dispatch:
